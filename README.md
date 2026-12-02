@@ -25,7 +25,7 @@ Slido：[`Slido`](https://app.sli.do/event/oBajtdC5ZobNokWieGtjAg)
 |W10| 文字生成式AI簡介(3/3) Introduction to GAI (text): Decoding Strategies and Evaluations for Natural Language Generation | [`8-GPT3`](2026/Slides/W8_GPT3_InstructGPT_RLHF.pdf) | [`Video`](https://youtube.com/live/nnWt3cp0iwU?feature=share) |  |
 |W11| 大語言模型簡介與訓練 (1/3): Large language model concept and training (GPT-3, InstructGPT, RLHF) |[`8-GPT3`](2026/Slides/W8_GPT3_InstructGPT_RLHF.pdf) [`TA-GPT-T5`](2026/Slides/huggingface_tutorial_gpt2_t5.pdf) [`gpt.ipynb`](2026/Reference/gpt2_summarization.ipynb) [`t5.ipynb`](2026/Reference/t5_summarization.ipynb) | [`Video`](https://youtube.com/live/ErOtqkZgImA?feature=share) [`TA-GPT-T5`](https://youtu.be/NijzxIlzftU?si=RnXCWNx68Wja50SM) |  |
 |W12| 大語言模型簡介與訓練 (2/3): Parameter Efficient Fine-Tuning (PEFT) |  |  |  |
-|W13| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) I |  |  |  |
+|W13| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) I |  | [`Video`](https://youtube.com/live/2cfH3TZqcYA?feature=share) |  |
 |W14| **Exam** |  |  |  |
 |W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II |  |  |  |
 |W16| Reasoning / Agent |  |  |  |
