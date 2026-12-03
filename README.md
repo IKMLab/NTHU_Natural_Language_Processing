@@ -24,10 +24,10 @@ Slido：[`Slido`](https://app.sli.do/event/oBajtdC5ZobNokWieGtjAg)
 |W9 | 文字生成式AI簡介(2/3) Introduction to GAI (text): ELMo, BERT, GPT, and T5 (BERT and its Family) | [`5-Decode`](2026/Slides/W5_decoding.pdf) | [`Video`](https://youtube.com/live/eYoEmm-dT_0?feature=share) | [`HW3`](2026/Assignments/Assignment3) |
 |W10| 文字生成式AI簡介(3/3) Introduction to GAI (text): Decoding Strategies and Evaluations for Natural Language Generation | [`8-GPT3`](2026/Slides/W8_GPT3_InstructGPT_RLHF.pdf) | [`Video`](https://youtube.com/live/nnWt3cp0iwU?feature=share) |  |
 |W11| 大語言模型簡介與訓練 (1/3): Large language model concept and training (GPT-3, InstructGPT, RLHF) |[`8-GPT3`](2026/Slides/W8_GPT3_InstructGPT_RLHF.pdf) [`TA-GPT-T5`](2026/Slides/huggingface_tutorial_gpt2_t5.pdf) [`gpt.ipynb`](2026/Reference/gpt2_summarization.ipynb) [`t5.ipynb`](2026/Reference/t5_summarization.ipynb) | [`Video`](https://youtube.com/live/ErOtqkZgImA?feature=share) [`TA-GPT-T5`](https://youtu.be/NijzxIlzftU?si=RnXCWNx68Wja50SM) |  |
-|W12| 大語言模型簡介與訓練 (2/3): Parameter Efficient Fine-Tuning (PEFT) | [`TA-API`](2026/Slides/llm_api_tutorial.pdf) [`TA-RAG-1`](2026/Slides/rag_tutorial_1.pdf) [`TA-RAG-2`](2026/Slides/rag_tutorial_2.pdf) | [`TA-API`](https://www.youtube.com/live/xGwQYvya_Ag) [`TA-RAG-1`](https://www.youtube.com/live/anCghHOjzV0?si=ZFKERNMvSkfXms1x&t=2622) [`TA-RAG-2`](https://youtu.be/fKtYWeM5BQ4?si=jYAB28VKD38z6hWV) |  |
+|W12| 大語言模型簡介與訓練 (2/3): Parameter Efficient Fine-Tuning (PEFT) | [`TA-API`](2026/Slides/llm_api_tutorial.pdf)  | [`TA-API`](https://www.youtube.com/live/xGwQYvya_Ag)  |  |
 |W13| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) I | [`9-PEFT`](2026/Slides/W9_PEFT.pdf) | [`Video`](https://youtube.com/live/2cfH3TZqcYA?feature=share) | [`HW4`](2026/Assignments/Assignment4) |
 |W14| **Exam** |  |  |  |
-|W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II |  |  |  |
+|W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II | [`11-RAG`](2026/Slides/W11_RAG.pdf) [`TA-RAG-1`](2026/Slides/rag_tutorial_1.pdf) [`TA-RAG-2`](2026/Slides/rag_tutorial_2.pdf) | [`TA-RAG-1`](https://www.youtube.com/live/anCghHOjzV0?si=ZFKERNMvSkfXms1x&t=2622) [`TA-RAG-2`](https://youtu.be/fKtYWeM5BQ4?si=jYAB28VKD38z6hWV) |  |
 |W16| Reasoning / Agent |  |  |  |
 |W17| - |  |  |  |
 |W18| - |  |  |  |
