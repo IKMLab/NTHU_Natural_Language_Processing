@@ -27,7 +27,7 @@ Slido：[`Slido`](https://app.sli.do/event/oBajtdC5ZobNokWieGtjAg)
 |W12| 大語言模型簡介與訓練 (2/3): Parameter Efficient Fine-Tuning (PEFT) | [`TA-API`](2026/Slides/llm_api_tutorial.pdf)  | [`TA-API`](https://www.youtube.com/live/xGwQYvya_Ag)  |  |
 |W13| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) I | [`9-PEFT`](2026/Slides/W9_PEFT.pdf) | [`Video`](https://youtube.com/live/2cfH3TZqcYA?feature=share) | [`HW4`](2026/Assignments/Assignment4) |
 |W14| **Exam** |  |  |  |
-|W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II | [`11-RAG`](2026/Slides/W11_RAG.pdf) [`TA-RAG-1`](2026/Slides/rag_tutorial_1.pdf) [`TA-RAG-2`](2026/Slides/rag_tutorial_2.pdf) | [`TA-RAG-1`](https://www.youtube.com/live/anCghHOjzV0?si=ZFKERNMvSkfXms1x&t=2622) [`TA-RAG-2`](https://youtu.be/fKtYWeM5BQ4?si=jYAB28VKD38z6hWV) |  |
+|W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II | [`11-RAG`](2026/Slides/W11_RAG.pdf) [`TA-RAG-1`](2026/Slides/rag_tutorial_1.pdf) [`TA-RAG-2`](2026/Slides/rag_tutorial_2.pdf) | [`TA-RAG-1`](https://www.youtube.com/live/anCghHOjzV0?si=ZFKERNMvSkfXms1x&t=2622) [`TA-RAG-2`](https://youtu.be/fKtYWeM5BQ4?si=jYAB28VKD38z6hWV) [`Video`](https://youtube.com/live/aywbJxhjfe4?feature=share) |  |
 |W16| Reasoning / Agent |  |  |  |
 |W17| - |  |  |  |
 |W18| - |  |  |  |
