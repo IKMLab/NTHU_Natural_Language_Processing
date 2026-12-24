@@ -28,7 +28,7 @@ Slido：[`Slido`](https://app.sli.do/event/oBajtdC5ZobNokWieGtjAg)
 |W13| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) I | [`9-PEFT`](2026/Slides/W9_PEFT.pdf) | [`Video`](https://youtube.com/live/2cfH3TZqcYA?feature=share) | [`HW4`](2026/Assignments/Assignment4) |
 |W14| **Exam** |  |  |  |
 |W15| 大語言模型簡介與訓練 (3/3): Introduction and Review technique of Retrieval Augmented Generation (RAG) II | [`11-RAG`](2026/Slides/W11_RAG.pdf) [`TA-RAG-1`](2026/Slides/rag_tutorial_1.pdf) [`TA-RAG-2`](2026/Slides/rag_tutorial_2.pdf) | [`TA-RAG-1`](https://www.youtube.com/live/anCghHOjzV0?si=ZFKERNMvSkfXms1x&t=2622) [`TA-RAG-2`](https://youtu.be/fKtYWeM5BQ4?si=jYAB28VKD38z6hWV) [`Video`](https://youtube.com/live/aywbJxhjfe4?feature=share) |  |
-|W16| Reasoning / Agent |  | [`Video`](https://www.youtube.com/live/09JYwUML5rk?si=GnG13fXpOIx3ECYx) |  |
+|W16| Reasoning / Agent | [`11-RAG`](2026/Slides/W11_RAG.pdf) [Google](2026/Slides/Note_from_Google_DeepMind’s_Reasoning_Talk.pdf) [`Summary`](2026/Slides/Course_summary_2026.pdf)| [`Video`](https://www.youtube.com/live/09JYwUML5rk?si=GnG13fXpOIx3ECYx) |  |
 |W17| - |  |  |  |
 |W18| - |  |  |  |
 - Italics: *Tutorial*
